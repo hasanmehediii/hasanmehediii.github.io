@@ -1,6 +1,7 @@
 import React from 'react';
 import { MY_PROJECTS } from '../../constants';
 import { Project } from '../../types';
+import PreviewImage from '../UI/PreviewImage';
 import {
   ArrowUpRight,
   Code2,
@@ -24,10 +25,10 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project, index }) => {
       <span className="project-corner project-corner--bottom" aria-hidden="true" />
 
       <div className="relative aspect-[16/10] overflow-hidden bg-[#020806]">
-        <img
+        <PreviewImage
           src={project.image}
+          previewSrc={project.imagePreview}
           alt={`${project.title} project preview`}
-          loading="lazy"
           className="h-full w-full object-cover opacity-80 saturate-[0.8] transition-all duration-700 ease-out group-hover/card:scale-105 group-hover/card:opacity-100 group-hover/card:saturate-100"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#08110d] via-transparent to-black/20" />
@@ -48,10 +49,10 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project, index }) => {
 
         {project.logo && (
           <div className="absolute bottom-4 left-4 flex h-11 w-11 items-center justify-center overflow-hidden rounded-xl border border-white/15 bg-black/70 p-1.5 shadow-lg backdrop-blur-md">
-            <img
+            <PreviewImage
               src={project.logo}
+              previewSrc={project.logoPreview}
               alt=""
-              loading="lazy"
               onError={(event) => {
                 event.currentTarget.parentElement?.classList.add('hidden');
               }}

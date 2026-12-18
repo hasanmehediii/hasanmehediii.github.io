@@ -12,7 +12,9 @@ export interface Project {
   href: string;
   liveLink?: string;
   logo: string;
+  logoPreview?: string;
   image: string;
+  imagePreview?: string;
   tags: Tag[];
 }
 

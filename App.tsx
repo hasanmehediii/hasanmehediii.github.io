@@ -33,13 +33,9 @@ const App: React.FC = () => {
           <Skills />
         </Reveal>
         
-        <Reveal>
-          <Projects />
-        </Reveal>
+        <Projects />
 
-        <Reveal>
-          <Achievements />
-        </Reveal>
+        <Achievements />
         
         <Reveal>
           <Contact />

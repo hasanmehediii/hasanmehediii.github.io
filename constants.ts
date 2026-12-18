@@ -70,7 +70,9 @@ export const MY_PROJECTS: Project[] = [
     href: "https://www.github.com/hasanmehediii/LabGuard",
     liveLink: "#",
     logo: "/assets/projects/labguard-logo.png",
+    logoPreview: "/assets/projects/labguard-logo.webp",
     image: "/assets/projects/labguard.jfif",
+    imagePreview: "/assets/projects/labguard.webp",
     tags: [
       { id: 1, name: "Go" },
       { id: 2, name: "Typescript" },
@@ -87,7 +89,9 @@ export const MY_PROJECTS: Project[] = [
     href: "https://www.github.com/hasanmehediii/CodeLens",
     liveLink: "https://codelens-mehedi.vercel.app",
     logo: "/assets/projects/codelens-logo.png",
+    logoPreview: "/assets/projects/codelens-logo.webp",
     image: "/assets/projects/codelens.png",
+    imagePreview: "/assets/projects/codelens.webp",
     tags: [
       { id: 1, name: "Next.js" },
       { id: 2, name: "FastAPI" },
@@ -104,7 +108,9 @@ export const MY_PROJECTS: Project[] = [
     href: "https://www.github.com/hasanmehediii/CleanBD",
     liveLink: "https://cleanbd.vercel.app",
     logo: "/assets/projects/cleanbd-logo.png",
+    logoPreview: "/assets/projects/cleanbd-logo.webp",
     image: "/assets/projects/cleanbd.png",
+    imagePreview: "/assets/projects/cleanbd.webp",
     tags: [
       { id: 1, name: "Next.js" },
       { id: 2, name: "Express.js" },
@@ -121,7 +127,9 @@ export const MY_PROJECTS: Project[] = [
     href: "https://github.com/hasanmehediii/Shurokkha_Bangladesh",
     liveLink: "https://shurokkha-bd.vercel.app",
     logo: "/assets/projects/shurokkha-logo.png",
+    logoPreview: "/assets/projects/shurokkha-logo.webp",
     image: "/assets/projects/shurokkha.jpeg",
+    imagePreview: "/assets/projects/shurokkha.webp",
     tags: [
       { id: 1, name: "TypeScript" },
       { id: 2, name: "JavaScript" },
@@ -137,7 +145,9 @@ export const MY_PROJECTS: Project[] = [
     href: "https://github.com/hasanmehediii/NutriSastho-AI",
     liveLink: "https://nutri-sastho-ai.vercel.app",
     logo: "/assets/projects/nutri-sastho-ai-logo.png",
+    logoPreview: "/assets/projects/nutri-sastho-ai-logo.webp",
     image: "/assets/projects/nutri-sastho-ai.png",
+    imagePreview: "/assets/projects/nutri-sastho-ai.webp",
     tags: [
       { id: 1, name: "Web Scraping" },
       { id: 2, name: "MCP Server" },
@@ -154,7 +164,9 @@ export const MY_PROJECTS: Project[] = [
     href: "https://www.github.com/hasanmehediii/KrishiSheba",
     liveLink: "#",
     logo: "/assets/projects/krishisheba-logo.png",
+    logoPreview: "/assets/projects/krishisheba-logo.webp",
     image: "/assets/projects/krishisheba.png",
+    imagePreview: "/assets/projects/krishisheba.webp",
     tags: [
       { id: 1, name: "Flutter" },
       { id: 2, name: "Firebase" },
@@ -171,7 +183,9 @@ export const MY_PROJECTS: Project[] = [
     href: "https://www.github.com/hasanmehediii/CSE-3111-Project",
     liveLink: "#",
     logo: "/assets/projects/proxy.png",
+    logoPreview: "/assets/projects/proxy.webp",
     image: "/assets/projects/CacheCaught.png",
+    imagePreview: "/assets/projects/CacheCaught.webp",
     tags: [
       { id: 1, name: "Python" },
       { id: 2, name: "Flask" },
@@ -188,7 +202,9 @@ export const MY_PROJECTS: Project[] = [
     href: "https://www.github.com/hasanmehediii/CSE-2216-Project",
     liveLink: "#",
     logo: "/assets/projects/language.png",
+    logoPreview: "/assets/projects/language.webp",
     image: "/assets/projects/LangMastero.png",
+    imagePreview: "/assets/projects/LangMastero.webp",
     tags: [
       { id: 1, name: "Flutter" },
       { id: 2, name: "MongoDB" },
@@ -205,7 +221,9 @@ export const MY_PROJECTS: Project[] = [
     href: "https://www.github.com/hasanmehediii/CSE-3116-Project",
     liveLink: "https://github.com/hasanmehediii/CSE-3116-Project/blob/main/firefighter.gif",
     logo: "/assets/projects/esp32.png",
+    logoPreview: "/assets/projects/esp32.webp",
     image: "/assets/projects/Firefightercar.png",
+    imagePreview: "/assets/projects/Firefightercar.webp",
     tags: [
       { id: 1, name: "ESP32 Microcontroller" },
       { id: 2, name: "L298N Motor Driver" },
@@ -222,7 +240,9 @@ export const MY_PROJECTS: Project[] = [
     href: "https://www.github.com/hasanmehediii/CSE-2211-Project",
     liveLink: "https://goribergari.vercel.app",
     logo: "/assets/projects/goribergari-logo.png",
+    logoPreview: "/assets/projects/goribergari-logo.webp",
     image: "/assets/projects/goribergari.png",
+    imagePreview: "/assets/projects/goribergari.webp",
     tags: [
       { id: 1, name: "React" },
       { id: 2, name: "FastAPI" },
@@ -240,7 +260,9 @@ export const MY_PROJECTS: Project[] = [
     href: "https://www.github.com/hasanmehediii/CSE-3112-Project",
     liveLink: "https://khaikhai.vercel.app/",
     logo: "/assets/projects/khaikhai-logo.png",
+    logoPreview: "/assets/projects/khaikhai-logo.webp",
     image: "/assets/projects/khaikhai.png",
+    imagePreview: "/assets/projects/khaikhai.webp",
     tags: [
       { id: 1, name: "React" },
       { id: 2, name: "FastAPI" },
@@ -257,7 +279,9 @@ export const MY_PROJECTS: Project[] = [
     href: "https://www.github.com/hasanmehediii/CSE-2112-Project",
     liveLink: "#",
     logo: "/assets/projects/movies.png",
+    logoPreview: "/assets/projects/movies.webp",
     image: "/assets/projects/2.png",
+    imagePreview: "/assets/projects/2.webp",
     tags: [
       { id: 1, name: "Java" },
       { id: 2, name: "JavaFX" },
@@ -273,7 +297,9 @@ export const MY_PROJECTS: Project[] = [
     href: "https://github.com/hasanmehediii/CSE-1211-Project",
     liveLink: "#",
     logo: "/assets/projects/snake.png",
+    logoPreview: "/assets/projects/snake.webp",
     image: "/assets/projects/3.png",
+    imagePreview: "/assets/projects/3.webp",
     tags: [
       { id: 1, name: "C++" },
       { id: 2, name: "SDL2" },

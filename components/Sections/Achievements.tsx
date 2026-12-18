@@ -1,5 +1,6 @@
 import React from 'react';
 import { ArrowUpRight, Flag, Trophy } from 'lucide-react';
+import PreviewImage from '../UI/PreviewImage';
 import './Achievements.css';
 
 const achievements = [
@@ -11,6 +12,7 @@ const achievements = [
     result: 'Finalist',
     field: 'Among 600 teams',
     image: '/assets/certifications/ai-buildfest.png',
+    preview: '/assets/certifications/ai-buildfest.webp',
     imageWidth: 2000,
     imageHeight: 1414,
     alt: 'The Infinity AI Buildfest 2026 participation certificate awarded to Mehedi Hasan',
@@ -24,6 +26,7 @@ const achievements = [
     result: '123rd',
     field: 'Out of 1,119 teams worldwide',
     image: '/assets/certifications/international-ctf.png',
+    preview: '/assets/certifications/international-ctf.webp',
     imageWidth: 1201,
     imageHeight: 847,
     alt: 'HI Cyber Con 2026 certificate for Mehedi Hasan showing a global rank of 123rd out of 1,119 teams',
@@ -66,13 +69,12 @@ const Achievements: React.FC = () => (
                 aria-label={`View ${achievement.title} certificate at full size (opens in a new tab)`}
                 className="achievement-preview"
               >
-                <img
+                <PreviewImage
                   src={achievement.image}
+                  previewSrc={achievement.preview}
                   alt={achievement.alt}
                   width={achievement.imageWidth}
                   height={achievement.imageHeight}
-                  loading="lazy"
-                  decoding="async"
                   className="achievement-image"
                 />
               </a>
