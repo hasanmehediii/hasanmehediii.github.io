@@ -32,6 +32,36 @@ const achievements = [
     alt: 'HI Cyber Con 2026 certificate for Mehedi Hasan showing a global rank of 123rd out of 1,119 teams',
     icon: Flag,
   },
+  {
+    id: 'du-cse-ctf',
+    title: 'DUCTF 2026 (Team DU_CK)',
+    category: 'University CTF',
+    organizer: 'Department of CSE, University of Dhaka',
+    result: '14th',
+    field: 'Out of 54 DU teams • 23 solves',
+    image: '/assets/certifications/du-cse-ctf.png',
+    preview: '/assets/certifications/du-cse-ctf.png',
+    imageWidth: 730,
+    imageHeight: 534,
+    alt: 'Team DU_CK scoreboard at the Department of CSE, University of Dhaka CTF showing 14th place out of 54 teams and 23 problems solved by Mehedi Hasan',
+    icon: Flag,
+    linkLabel: 'Scoreboard',
+  },
+  {
+    id: 'ruet-cse-fest-2027',
+    title: 'RUET CSE Fest 2027 (Team DU_CK)',
+    category: 'National CTF',
+    organizer: 'Department of CSE, RUET',
+    result: 'Finalist',
+    field: 'Top 30 teams • 12 solves',
+    image: '/assets/certifications/ruet-cse-fest.png',
+    preview: '/assets/certifications/ruet-cse-fest.png',
+    imageWidth: 660,
+    imageHeight: 354,
+    alt: 'Team DU_CK overview for RUET CSE Fest 2027 showing qualification for the final round among top 30 teams with 12 problems solved by Mehedi Hasan',
+    icon: Flag,
+    linkLabel: 'Scoreboard',
+  },
 ];
 
 const Achievements: React.FC = () => (
@@ -103,7 +133,7 @@ const Achievements: React.FC = () => (
                     aria-label={`View ${achievement.title} certificate (opens in a new tab)`}
                     className="achievement-link"
                   >
-                    Certificate
+                    {achievement.linkLabel ?? 'Certificate'}
                     <ArrowUpRight size={16} aria-hidden="true" />
                   </a>
                 </div>
