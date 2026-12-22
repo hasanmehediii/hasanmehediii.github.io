@@ -35,17 +35,16 @@ const achievements = [
   {
     id: 'du-cse-ctf',
     title: 'DUCTF 2026 (Team DU_CK)',
-    category: 'University CTF',
-    organizer: 'Department of CSE, University of Dhaka',
+    category: 'Intra-University CTF',
+    organizer: 'CSEDU Informatics Club, University of Dhaka',
     result: '14th',
-    field: 'Out of 54 DU teams • 23 solves',
-    image: '/assets/certifications/du-cse-ctf.png',
-    preview: '/assets/certifications/du-cse-ctf.png',
-    imageWidth: 730,
-    imageHeight: 534,
-    alt: 'Team DU_CK scoreboard at the Department of CSE, University of Dhaka CTF showing 14th place out of 54 teams and 23 problems solved by Mehedi Hasan',
+    field: 'Out of 56 teams',
+    image: '/assets/certifications/ductf.webp',
+    documentUrl: '/assets/certifications/DUCTF.pdf',
+    imageWidth: 800,
+    imageHeight: 566,
+    alt: 'DUCTF 2026 certificate of participation awarded to Mehedi Hasan',
     icon: Flag,
-    linkLabel: 'Scoreboard',
   },
   {
     id: 'ruet-cse-fest-2027',
@@ -86,6 +85,9 @@ const Achievements: React.FC = () => (
       <div className="achievements-grid">
         {achievements.map((achievement) => {
           const Icon = achievement.icon;
+          const linkUrl = achievement.documentUrl ?? achievement.image;
+          const linkLabel = achievement.linkLabel ?? 'Certificate';
+          const linkDescription = `View ${achievement.title} ${linkLabel.toLowerCase()} (opens in a new tab)`;
 
           return (
             <article
@@ -93,10 +95,10 @@ const Achievements: React.FC = () => (
               className="achievement-card"
             >
               <a
-                href={achievement.image}
+                href={linkUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label={`View ${achievement.title} certificate at full size (opens in a new tab)`}
+                aria-label={linkDescription}
                 className="achievement-preview"
               >
                 <PreviewImage
@@ -127,13 +129,13 @@ const Achievements: React.FC = () => (
                     <p className="achievement-field">{achievement.field}</p>
                   </div>
                   <a
-                    href={achievement.image}
+                    href={linkUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label={`View ${achievement.title} certificate (opens in a new tab)`}
+                    aria-label={linkDescription}
                     className="achievement-link"
                   >
-                    {achievement.linkLabel ?? 'Certificate'}
+                    {linkLabel}
                     <ArrowUpRight size={16} aria-hidden="true" />
                   </a>
                 </div>
