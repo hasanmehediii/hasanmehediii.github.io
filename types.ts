@@ -9,12 +9,13 @@ export interface Project {
   title: string;
   description: string;
   subDescription: string[];
-  href: string;
+  href?: string;
   liveLink?: string;
-  logo: string;
+  logo?: string;
   logoPreview?: string;
   image: string;
   imagePreview?: string;
+  bannerHasEdgeText?: boolean;
   tags: Tag[];
 }
 

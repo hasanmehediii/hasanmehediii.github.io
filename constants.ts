@@ -61,6 +61,75 @@ export const SKILLS: SkillItem[] = [
 
 export const MY_PROJECTS: Project[] = [
   {
+    id: 14,
+    title: "NetDoctor",
+    description: "Diagnoses web and API request failures across DNS, TCP, TLS, HTTP, and CORS.",
+    subDescription: [
+      "The dashboard, CLI, and API share a rules-based engine that shows where a request failed and suggests what to check next.",
+    ],
+    logo: "/assets/projects/netdoctor-logo.webp",
+    image: "/assets/projects/netdoctor.webp",
+    tags: [
+      { id: 1, name: "Python" },
+      { id: 2, name: "FastAPI" },
+      { id: 3, name: "Next.js" },
+    ],
+  },
+  {
+    id: 15,
+    title: "CampusBridge",
+    description: "Helps CSE students in Bangladesh learn, verify skills, and find matching jobs.",
+    subDescription: [
+      "Team Setu built this hackathon MVP with practical learning tracks, timed assessments, and job matching based on verified skills.",
+    ],
+    href: "https://github.com/hasanmehediii/CampusBridge",
+    liveLink: "https://campus-bridge-eosin-nine.vercel.app",
+    logo: "/assets/projects/campusbridge-logo.webp",
+    image: "/assets/projects/campusbridge.png",
+    imagePreview: "/assets/projects/campusbridge.webp",
+    bannerHasEdgeText: true,
+    tags: [
+      { id: 1, name: "Spring Boot" },
+      { id: 2, name: "React" },
+      { id: 3, name: "PostgreSQL" },
+    ],
+  },
+  {
+    id: 16,
+    title: "Proofly",
+    description: "Scores practical work against rubrics and lets learners share verified results.",
+    subDescription: [
+      "Learners can submit work samples or solve coding and SQL problems in the browser. Reports show the evidence behind each score.",
+    ],
+    liveLink: "https://proofly-test.vercel.app",
+    logo: "/assets/projects/proofly-logo.webp",
+    image: "/assets/projects/proofly.png",
+    imagePreview: "/assets/projects/proofly.webp",
+    bannerHasEdgeText: true,
+    tags: [
+      { id: 1, name: "Next.js" },
+      { id: 2, name: "FastAPI" },
+      { id: 3, name: "PostgreSQL" },
+    ],
+  },
+  {
+    id: 17,
+    title: "GovCopilot",
+    description: "Answers policy questions in Bangla and English with page-level citations.",
+    subDescription: [
+      "PolicyLens retrieves passages from official publications, validates citations, and reports when it cannot find sufficient evidence.",
+    ],
+    liveLink: "https://govcopilot-bd.vercel.app",
+    logo: "/assets/projects/govcopilot-logo.webp",
+    image: "/assets/projects/govcopilot.webp",
+    tags: [
+      { id: 1, name: "Next.js" },
+      { id: 2, name: "FastAPI" },
+      { id: 3, name: "LangGraph" },
+      { id: 4, name: "pgvector" },
+    ],
+  },
+  {
     id: 1,
     title: "LabGuard",
     description: "Run LabGuard on an instructor Ubuntu laptop, connect participating devices to a reachable shared network, and use managed setup scripts to route supported student traffic through LabGuard DNS and proxy.",

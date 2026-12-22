@@ -17,7 +17,9 @@ interface ProjectCardProps {
 
 const ProjectCard: React.FC<ProjectCardProps> = ({ project, index }) => {
   const hasLiveDemo = Boolean(project.liveLink && project.liveLink !== '#');
+  const hasProjectLinks = hasLiveDemo || Boolean(project.href);
   const projectNumber = String(index + 1).padStart(2, '0');
+  const bannerAlignment = project.bannerHasEdgeText ? 'origin-left object-[15%_center]' : '';
 
   return (
     <article className="project-card group/card relative flex h-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-[#08110d] shadow-[0_24px_70px_rgba(0,0,0,0.3)] transition-all duration-500 hover:-translate-y-2 hover:border-cyber-primary/60 hover:shadow-[0_28px_80px_rgba(0,255,65,0.12)] focus-within:border-cyber-primary/70">
@@ -29,21 +31,29 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project, index }) => {
           src={project.image}
           previewSrc={project.imagePreview}
           alt={`${project.title} project preview`}
-          className="h-full w-full object-cover opacity-80 saturate-[0.8] transition-all duration-700 ease-out group-hover/card:scale-105 group-hover/card:opacity-100 group-hover/card:saturate-100"
+          className={`h-full w-full object-cover opacity-80 saturate-[0.8] transition-all duration-700 ease-out group-hover/card:scale-105 group-hover/card:opacity-100 group-hover/card:saturate-100 ${bannerAlignment}`}
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#08110d] via-transparent to-black/20" />
         <div className="project-grid absolute inset-0 opacity-25 transition-opacity duration-500 group-hover/card:opacity-10" />
 
-        <div className="absolute left-4 top-4 flex items-center gap-2 rounded-full border border-white/10 bg-black/65 px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.18em] text-slate-300 backdrop-blur-md">
-          <Radio
-            size={11}
-            className={hasLiveDemo ? 'text-cyber-primary' : 'text-amber-400'}
-            aria-hidden="true"
-          />
-          {hasLiveDemo ? 'Live system' : 'Source build'}
-        </div>
+        {hasProjectLinks && !project.bannerHasEdgeText && (
+          <div className="absolute left-4 top-4 flex items-center gap-2 rounded-full border border-white/10 bg-black/65 px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.18em] text-slate-300 backdrop-blur-md">
+            <Radio
+              size={11}
+              className={hasLiveDemo ? 'text-cyber-primary' : 'text-amber-400'}
+              aria-hidden="true"
+            />
+            {hasLiveDemo ? 'Live system' : 'Source build'}
+          </div>
+        )}
 
-        <span className="absolute right-4 top-3 font-tech text-4xl tracking-tighter text-white/20 transition-colors duration-300 group-hover/card:text-cyber-primary/40">
+        {project.bannerHasEdgeText && (
+          <div className="pointer-events-none absolute right-0 top-0 h-20 w-32 bg-[radial-gradient(ellipse_at_70%_30%,#020806_0%,rgba(2,8,6,0.85)_30%,transparent_72%)]" />
+        )}
+        <span
+          aria-hidden="true"
+          className="absolute right-4 top-3 font-tech text-4xl tracking-tighter text-white/20 transition-colors duration-300 group-hover/card:text-cyber-primary/40"
+        >
           {projectNumber}
         </span>
 
@@ -94,40 +104,44 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project, index }) => {
           ))}
         </ul>
 
-        <div className="mt-auto flex items-center gap-3 border-t border-white/[0.07] pt-5">
-          {hasLiveDemo ? (
-            <a
-              href={project.liveLink}
-              target="_blank"
-              rel="noreferrer"
-              aria-label={`Open live demo for ${project.title}`}
-              className="project-action project-action--primary"
-            >
-              <ExternalLink size={15} aria-hidden="true" />
-              Live demo
-            </a>
-          ) : (
-            <span
-              className="project-action cursor-not-allowed border-white/10 text-slate-600"
-              aria-label={`No live demo available for ${project.title}`}
-              title="Live demo not available"
-            >
-              <ExternalLink size={15} aria-hidden="true" />
-              No demo
-            </span>
-          )}
+        {hasProjectLinks && (
+          <div className="mt-auto flex items-center gap-3 border-t border-white/[0.07] pt-5">
+            {hasLiveDemo ? (
+              <a
+                href={project.liveLink}
+                target="_blank"
+                rel="noreferrer"
+                aria-label={`Open live demo for ${project.title}`}
+                className="project-action project-action--primary"
+              >
+                <ExternalLink size={15} aria-hidden="true" />
+                Live demo
+              </a>
+            ) : (
+              <span
+                className="project-action cursor-not-allowed border-white/10 text-slate-600"
+                aria-label={`No live demo available for ${project.title}`}
+                title="Live demo not available"
+              >
+                <ExternalLink size={15} aria-hidden="true" />
+                No demo
+              </span>
+            )}
 
-          <a
-            href={project.href}
-            target="_blank"
-            rel="noreferrer"
-            aria-label={`View ${project.title} source code on GitHub`}
-            className="project-action border-white/10 text-slate-300 hover:border-white/25 hover:bg-white/[0.06] hover:text-white"
-          >
-            <Github size={15} aria-hidden="true" />
-            Source
-          </a>
-        </div>
+            {project.href && (
+              <a
+                href={project.href}
+                target="_blank"
+                rel="noreferrer"
+                aria-label={`View ${project.title} source code on GitHub`}
+                className="project-action border-white/10 text-slate-300 hover:border-white/25 hover:bg-white/[0.06] hover:text-white"
+              >
+                <Github size={15} aria-hidden="true" />
+                Source
+              </a>
+            )}
+          </div>
+        )}
       </div>
     </article>
   );
